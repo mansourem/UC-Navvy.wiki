@@ -48,4 +48,10 @@ For Notifications, we can use WebSockets or Firebase
 *We can do most of these operations solely with Google Maps API, But we can embed others. Like the Waze Transport SDK (Allows integration with Waze's Real time traffic Data) Firebase/Websockets (For construction reports and notifications)*
 
 
+**LINKS FOR RESOURCES AND SUPPORT**
+
+https://developers.google.com/maps/documentation/javascript/add-google-map
+
+https://www.youtube.com/watch?v=KIC0OK9nKXY
+
 
