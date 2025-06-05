@@ -17,14 +17,13 @@
 * Plugin for routing between start and end points!! HELL YEAH
 * [GitHub repo](https://github.com/perliedman/leaflet-routing-machine)
 * Start and end points are defined at marker objects (waypoints)
-* 
-```Javascript
+* ```Javascript
 L.Routing.control({
   waypoints:[
     L.latLng(startLat, startLong),
     L.latLng(endLat, endLong),
   ]
-})```
+})
 
 
 
