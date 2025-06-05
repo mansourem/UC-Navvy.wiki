@@ -43,7 +43,7 @@ L.Routing.control({
 * REST=Representational State Transfer, most common
 * Let's not use SOAP. Firebase uses a REST-like structure under the hood
 
-## [What is an API (podcast episode)](https://hot-girls-code.com/podcast/68-what-is-an-api)
+## [What is an API? (podcast episode)](https://hot-girls-code.com/podcast/68-what-is-an-api)
 * APIs are how different software and apps "talk" to each other. APIs are little messengers
 * Analogy: You go to a restaurant and read the menu. What you see on the menu is not the actual meal, and the menu does not cook the food, it just tells you what the options are and how to customize (extra cheese, spicy scale, etc.). The menu is API documentation. When you decide on your order, you do not walk to the kitchen and tell them; you tell the server what you want. The server is the API and tells the kitchen (the backend system). When done, the server brings your meal back to you (API returns result)
 
