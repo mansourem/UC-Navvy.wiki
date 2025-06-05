@@ -1,4 +1,5 @@
 # Leaflet
+
 ## [Leaflet Documentation](https://leafletjs.com/reference.html)
 * Open-source JS library for mobile-friendly interactive maps
 * Create a map object in a div (params: coordinates, zoom level)
@@ -36,6 +37,7 @@ L.Routing.control({
 ## [Leaflet from Basic to Advanced (crashcourse playlist)](https://www.youtube.com/playlist?list=PLyWyQBSWLw1NH1wsA0wkSMTlQ45P0AqCj)
 * 29 videos. Has videos on Routing Machine, GeoJSON
 
+<br><br>
 # API Basics
 ## [REST API vs GraphQL vs SOAP (GeeksForGeeks)](https://www.geeksforgeeks.org/rest-api-vs-graphql-vs-soap/)
 * REST=Representational State Transfer, most common
@@ -45,6 +47,7 @@ L.Routing.control({
 * APIs are how different software and apps "talk" to each other. APIs are little messengers
 * Analogy: You go to a restaurant and read the menu. What you see on the menu is not the actual meal, and the menu does not cook the food, it just tells you what the options are and how to customize (extra cheese, spicy scale, etc.). The menu is API documentation. When you decide on your order, you do not walk to the kitchen and tell them; you tell the server what you want. The server is the API and tells the kitchen (the backend system). When done, the server brings your meal back to you (API returns result)
 
+<br><br>
 # HTML Basics
 HTML stands for "hypertext markup language." A markup language describes layout. It is not "run" like a Python or C++ script. HTML is what ALL browsers read and use the render pages. Every single website is HTML.
 
@@ -56,6 +59,11 @@ HTML stands for "hypertext markup language." A markup language describes layout.
 * [HTML Styles - CSS](https://www.w3schools.com/html/html_css.asp)
 * Some more [advanced examples](https://www.w3schools.com/html/html_examples.asp)
 
+## [HTML in 100 Seconds (video)](https://www.youtube.com/watch?v=ok-plXXHlWw&list=PL0vfts4VzfNiI1BsIK5u7LpPaIDKMJIDN&index=92)
+* Tag text to describe what it is (header1, header3, body, etc.)
+* Children (other HTML elements) can be nested inside
+
+<br><br>
 # CSS Basics
 CSS stands for "cascading style sheets." They are where you can control element styles in one place! (Like a variable)
 
@@ -63,6 +71,11 @@ CSS stands for "cascading style sheets." They are where you can control element 
 * CSS is the language we use to style an HTML document
 * Tutorials/examples just like HTML one above
 
+## [CSS in 100 Seconds (video)](https://www.youtube.com/watch?v=OEV8gMkCHXQ&list=PL0vfts4VzfNiI1BsIK5u7LpPaIDKMJIDN&index=94)
+* CSS makes websites pretty
+* CSS and HTML are besties for life
+
+<br><br>
 # React
 React is a JavaScript library used for building interactive user interfaces
 
@@ -95,6 +108,12 @@ export default function MyApp() {
 * Fabulous resource. Has embedded, interactive windows to try it yourself
 * [Build Tic-Tac-Toe tutorial](https://react.dev/learn/tutorial-tic-tac-toe)
 
+## [React in 100 Seconds (video)](https://www.youtube.com/watch?v=Tn6-PIqc4UM)
+* JS functions return HTML
+* States and hooks, current state, reactive state
+* The magical part of React, is not React itself, but the HUGE community of users. There are plugins for SO MANY things!
+
+<br><br>
 # Bootstrap
 Bootstrap is a popular open-source front-end framework that provides prebuilt HTML, CSS, and JavaScript components. It saves you a lot of work building components from scratch. It also provides a responsive functionality, but I need to learn more about it...
 
@@ -103,6 +122,17 @@ Bootstrap is a popular open-source front-end framework that provides prebuilt HT
 * Many describe it as a "CSS framework" or "CSS made easy"
 
 ## [Bootstrap Documentation - Get Started](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+* Not the most beginner-friendly/readable...
+
+<br><br>
+# Miscellaneous
+## [How I'd Learn Web Development If I Could Start Over (video)](https://www.youtube.com/watch?v=TG6XSFeOT3g)
+* Ehh not that valuable. He just talks about courses/mindset, not actual tools...
+
+## [100+ Web Development Things you Should Know (video)](https://www.youtube.com/watch?v=erEgovG9WBs)
+* Easy watch, highly recommend
+* Starts from the basics, what is internet?
+
 
 
 
