@@ -24,9 +24,9 @@ L.Routing.control({
     L.latLng(endLat, endLong),
   ]
 }).addTo(Map);
+```
 * Calculates distance, time, and displays step-by-step directions
 * This has so much built-in functionality. If we can use this, it would make our lives so much easier.
-```
 * Can drag and drop start/end points and automatically re-routes
 
 ## [Leaflet Map Routing JavaScript App (video)](https://www.youtube.com/watch?v=F8dnYNTncoU)
@@ -47,3 +47,20 @@ L.Routing.control({
 
 # HTML Basics
 * HTML stands for "hypertext markup language." A markup language describes layout. It is not "run" like a Python or C++ script. HTML is what ALL browsers read and use the render pages. Every single website is HTML.
+
+## [HTML Tutorial (W3Schools)](https://www.w3schools.com/html/default.asp)
+* [Basic examples](https://www.w3schools.com/html/html_basic.asp)
+* I think this is one of the best resources for learning HTML basics
+* [HTML Divs](https://www.w3schools.com/html/html_div.asp) are very important
+* [Styles](https://www.w3schools.com/html/html_styles.asp) are how we define how an element (a header, for example) looks. Allows us to change color, font, size, etc. Color, font, and size are all CSS properties.
+* [HTML Styles - CSS](https://www.w3schools.com/html/html_css.asp)
+* Some more [advanced examples](https://www.w3schools.com/html/html_examples.asp)
+
+# CSS Basics
+* CSS stands for "cascading style sheets." They are where you can control element styles in one place! (Like a variable)
+
+## [CSS Tutorial (W3Schools)](https://www.w3schools.com/css/default.asp)
+* CSS is the language we use to style an HTML document
+
+
+
