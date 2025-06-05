@@ -74,7 +74,7 @@ SQL is better for **structured data** like schedules and relationships.
 
 ---
 
-## 🔄 Firebase vs SQL vs Both – Comparison Table
+##   Firebase vs SQL vs Both – Comparison Table
 
 | Feature / Use Case                      | 🔥 Firebase (Firestore)                          | 🐘 SQL (Cloud SQL)                            | 🔁 Both Together                                                     |
 |----------------------------------------|--------------------------------------------------|-----------------------------------------------|---------------------------------------------------------------------|
