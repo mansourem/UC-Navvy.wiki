@@ -16,14 +16,33 @@
 ## [Leaflet Routing Machine (video)](https://www.youtube.com/watch?v=VVj1LeHDd8U)
 * Plugin for routing between start and end points!! HELL YEAH
 * [GitHub repo](https://github.com/perliedman/leaflet-routing-machine)
-* Start and end points are defined at marker objects (waypoints)
-* ```Javascript
+* Start and end points are defined at marker objects (waypoints):
+```JavaScript
 L.Routing.control({
   waypoints:[
     L.latLng(startLat, startLong),
     L.latLng(endLat, endLong),
   ]
-})
+}).addTo(Map);
+* Calculates distance, time, and displays step-by-step directions
+* This has so much built-in functionality. If we can use this, it would make our lives so much easier.
+* Can drag and drop start/end points and automatically re-routes
 
+## [Leaflet Map Routing JavaScript App (video)](https://www.youtube.com/watch?v=F8dnYNTncoU)
+* Sounds similar to Routing Machine. I'll have to research more before deciding which is better
+* The video walks though building the app from scratch, which is valuable
 
+## [Leaflet from Basic to Advanced (crashcourse playlist)](https://www.youtube.com/playlist?list=PLyWyQBSWLw1NH1wsA0wkSMTlQ45P0AqCj)
+* 29 videos. Has videos on Routing Machine, GeoJSON
 
+# API Basics
+## [REST API vs GraphQL vs SOAP (GeeksForGeeks)](https://www.geeksforgeeks.org/rest-api-vs-graphql-vs-soap/)
+* REST=Representational State Transfer, most common
+* Let's not use SOAP. Firebase uses a REST-like structure under the hood
+
+## [What is an API (podcast episode)](https://hot-girls-code.com/podcast/68-what-is-an-api)
+* APIs are how different software and apps "talk" to each other. APIs are little messengers
+* Analogy: You go to a restaurant and read the menu. What you see on the menu is not the actual meal, and the menu does not cook the food, it just tells you what the options are and how to customize (extra cheese, spicy scale, etc.). The menu is API documentation. When you decide on your order, you do not walk to the kitchen and tell them; you tell the server what you want. The server is the API and tells the kitchen (the backend system). When done, the server brings your meal back to you (API returns result)
+
+# HTML Basics
+* HTML stands for "hypertext markup language." A markup language describes layout. It is not "run" like a Python or C++ script. HTML is what ALL browsers read and use the render pages. Every single website is HTML.
