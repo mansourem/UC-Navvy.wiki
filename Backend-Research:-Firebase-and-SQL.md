@@ -41,11 +41,11 @@ Popular cloud-hosted options include:
 
 ---
 
-## 🆚 Firebase vs SQL Summary
+##  Firebase vs SQL Summary
 
-### 📋 Firebase vs SQL (Quick Comparison)
+###  Firebase vs SQL (Quick Comparison)
 
-| Feature              | 🔥 Firebase (Firestore)                        | 🐘 SQL (PostgreSQL, Cloud SQL)                         |
+| Feature              |  Firebase (Firestore)                         |  SQL (PostgreSQL, Cloud SQL)                          |
 |----------------------|-----------------------------------------------|--------------------------------------------------------|
 | **Setup**            | Very easy to start                            | Requires schema, server setup                         |
 | **Data Type**        | Flexible, document-based (NoSQL)              | Structured, relational (tables)                       |
@@ -54,14 +54,14 @@ Popular cloud-hosted options include:
 | **Scale**            | Auto-scales                                   | Scales with tuning                                    |
 | **UC Navvy Example** | Store hazard reports, map pins                | Store classes, rooms, student data                    |
 
-### 📝 Summary:
+###   Summary:
 Firebase is more flexible and ideal for **live events and user interactions**.  
 SQL is better for **structured data** like schedules and relationships.  
-> ✅ **Use both together** to combine real-time flexibility with backend power.
+>   **Use both together** to combine real-time flexibility with backend power.
 
 ---
 
-## 🔑 Benefits of Cloud SQL (PostgreSQL) for UC Navvy
+##   Benefits of Cloud SQL (PostgreSQL) for UC Navvy
 
 | Feature                  | Why It Helps                                                                 |
 |--------------------------|------------------------------------------------------------------------------|
@@ -96,7 +96,7 @@ SQL is better for **structured data** like schedules and relationships.
 
 ---
 
-## 📝 Final Summary
+##   Final Summary
 
 - ✅ Use **Firebase** for:
   - Hazard reports
@@ -107,6 +107,6 @@ SQL is better for **structured data** like schedules and relationships.
   - Storing class times, buildings, and complex relationships
   - Performing analytics or filtering hazards by time/location
 
-- 🔁 Use **both** together to get the best of both worlds:
+-    Use **both** together to get the best of both worlds:
   - Firebase for a **fast, reactive frontend**
   - SQL for a **powerful, structured backend**
