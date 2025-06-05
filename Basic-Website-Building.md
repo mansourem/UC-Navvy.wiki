@@ -46,7 +46,7 @@ L.Routing.control({
 * Analogy: You go to a restaurant and read the menu. What you see on the menu is not the actual meal, and the menu does not cook the food, it just tells you what the options are and how to customize (extra cheese, spicy scale, etc.). The menu is API documentation. When you decide on your order, you do not walk to the kitchen and tell them; you tell the server what you want. The server is the API and tells the kitchen (the backend system). When done, the server brings your meal back to you (API returns result)
 
 # HTML Basics
-* HTML stands for "hypertext markup language." A markup language describes layout. It is not "run" like a Python or C++ script. HTML is what ALL browsers read and use the render pages. Every single website is HTML.
+HTML stands for "hypertext markup language." A markup language describes layout. It is not "run" like a Python or C++ script. HTML is what ALL browsers read and use the render pages. Every single website is HTML.
 
 ## [HTML Tutorial (W3Schools)](https://www.w3schools.com/html/default.asp)
 * [Basic examples](https://www.w3schools.com/html/html_basic.asp)
@@ -57,10 +57,52 @@ L.Routing.control({
 * Some more [advanced examples](https://www.w3schools.com/html/html_examples.asp)
 
 # CSS Basics
-* CSS stands for "cascading style sheets." They are where you can control element styles in one place! (Like a variable)
+CSS stands for "cascading style sheets." They are where you can control element styles in one place! (Like a variable)
 
 ## [CSS Tutorial (W3Schools)](https://www.w3schools.com/css/default.asp)
 * CSS is the language we use to style an HTML document
+* Tutorials/examples just like HTML one above
+
+# React
+React is a JavaScript library used for building interactive user interfaces
+
+## [Please explain React like I'm 5 (Reddit)](https://www.reddit.com/r/learnprogramming/comments/8yi54n/please_explain_what_react_is_like_im_5/)
+* Answered a LOT of questions I had (and ones I didn't have).
+* DOM = Document Object Model. A page's DOM is a tree-structured, in-memory representation of an HTML document. It's not the HTML itself, it's a live object-oriented API
+* "Let's say I have many web pages, and on each web page I have the same table but with different values. It's going to get tedious real quick. It would be great if there were a way to build the layout of the table once instead of writing this markup over and over again. Enter React."
+* React lets you make UI objects (called "components")
+
+## [React Documentation - Quick Start](https://react.dev/learn)
+* React components are JavaScript functions that return markup:
+``` JavaScript
+function MyButton() {
+  return (
+    <button>I'm a button</button>
+  );
+}
+```
+* Now that you’ve declared MyButton, you can nest it into another component:
+``` JavaScript
+export default function MyApp() {
+  return (
+    <div>
+      <h1>Welcome to my app</h1>
+      <MyButton />
+    </div>
+  );
+}
+```
+* Fabulous resource. Has embedded, interactive windows to try it yourself
+* [Build Tic-Tac-Toe tutorial](https://react.dev/learn/tutorial-tic-tac-toe)
+
+# Bootstrap
+Bootstrap is a popular open-source front-end framework that provides prebuilt HTML, CSS, and JavaScript components. It saves you a lot of work building components from scratch. It also provides a responsive functionality, but I need to learn more about it...
+
+## [What is Bootstrap? (Reddit)](https://www.reddit.com/r/learnprogramming/comments/5mdp0a/what_is_bootstrap/)
+* Great house building analogy
+* Many describe it as a "CSS framework" or "CSS made easy"
+
+## [Bootstrap Documentation - Get Started](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
 
 
 
