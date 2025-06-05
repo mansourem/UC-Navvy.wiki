@@ -25,7 +25,7 @@ L.Routing.control({
   ]
 }).addTo(Map);
 * Calculates distance, time, and displays step-by-step directions
-* This has so much built-in functionality. If we can use this, it would make our lives so much easier.
+* This has so much built-in functionality. If we can use this, it would make our lives so much easier.```
 * Can drag and drop start/end points and automatically re-routes
 
 ## [Leaflet Map Routing JavaScript App (video)](https://www.youtube.com/watch?v=F8dnYNTncoU)
