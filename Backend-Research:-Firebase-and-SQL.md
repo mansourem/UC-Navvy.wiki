@@ -98,7 +98,7 @@ SQL is better for **structured data** like schedules and relationships.
 
 ##   Final Summary
 
--   Use **Firebase** for:
+Use **Firebase** for:
   - Hazard reports
   - Live map pins
   - User settings and real-time interactions
