@@ -110,6 +110,9 @@ Use **SQL** for:
 -    Use **both** together to get the best of both worlds:
   - Firebase for a **fast, reactive frontend**
   - SQL for a **powerful, structured backend**
+---
+---
+---
 
 ### Frontend Development Support – Firebase Google Studio (AI Integration)
 
