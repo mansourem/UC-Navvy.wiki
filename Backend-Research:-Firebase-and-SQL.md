@@ -103,7 +103,7 @@ Use **Firebase** for:
   - Live map pins
   - User settings and real-time interactions
 
--   Use **SQL** for:
+Use **SQL** for:
   - Storing class times, buildings, and complex relationships
   - Performing analytics or filtering hazards by time/location
 
