@@ -110,3 +110,53 @@ Use **SQL** for:
 -    Use **both** together to get the best of both worlds:
   - Firebase for a **fast, reactive frontend**
   - SQL for a **powerful, structured backend**
+
+### Frontend Development Support – Firebase Google Studio (AI Integration)
+
+To assist with frontend prototyping and rapid development, Firebase Google Studio can be used. It provides an AI-assisted development interface powered by Gemini, allowing us to generate and customize web applications through natural language prompts. This tool is compatible with Firebase backend services and may serve as a useful starting point for building UC Navvy’s frontend interface.
+
+#### Tool Overview
+
+**Firebase Google Studio AI Features:**
+- Gemini-based AI interface to scaffold apps using text prompts.
+- Start from a blank canvas or import an existing GitHub repository.
+- Code editor similar to Visual Studio Code with full backend and frontend access.
+- Terminal integration for logging and debugging.
+- Auto-generation of API keys when required.
+- Built-in GitHub integration for version control.
+- Support for public access preview URLs for easy testing.
+- Allows selection and modification of specific frontend components.
+
+#### Development Workflow Notes
+
+Steps for AI-driven app creation (based on example video walkthroughs):
+
+1. Use a text prompt to define app structure, components, and UI layout.
+2. Request backend setup including Firestore, Authentication, and Storage.
+3. Import existing code or link a GitHub repository to continue development.
+4. Generate API keys and enable advanced functionality through AI.
+5. Use the integrated code editor to view and edit both frontend and backend code.
+6. Test the app with a public URL before deployment.
+7. Use the integrated GitHub panel to push changes to a repository.
+
+#### Reference Materials
+
+- [Ultimate Beginner’s Guide to Firebase (7 years ago)](https://www.youtube.com/watch?v=9kRgVxULbag)
+- [Firebase Tutorial - Full App Walkthrough (2 years ago)](https://www.youtube.com/watch?v=2hR-uWjBAgw)
+- [Google Firebase Studio with AI (Gemini-based)](https://www.youtube.com/watch?v=Rd6F5wHIysM)
+
+The last video includes an example of using Gemini to build a pixel Pokémon tracker app, which demonstrates how app logic, storage, and frontend components can be scaffolded using prompts and edited through a full-featured IDE.
+
+#### Application to UC Navvy
+
+Initial testing of an AI-generated navigation prototype was conducted using the following Firebase Studio project:
+
+[https://studio.firebase.google.com/studio-1684619137](https://studio.firebase.google.com/studio-1684619137)
+
+This demonstrates how we can potentially use prompt-driven development for early versions of the UC Navvy interface.
+
+#### Limitations
+
+- AI does not fully integrate backend services; manual setup of Firestore and other components is required.
+- Firebase hosting incurs cost (under the Blaze plan).
+- AI-generated prototypes require review and refinement before production deployment.
