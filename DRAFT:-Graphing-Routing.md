@@ -14,4 +14,8 @@ Mark the current node as visited (done processing it).
 
 3. Repeat until all nodes have been visited or the shortest path to the desired node is found.
 
-Basics with code examples - Dijksta;s Algorithm](https://www.datacamp.com/tutorial/dijkstra-algorithm-in-python)
+## Helpful resources
+* [Dijksta's Algorithm](https://www.datacamp.com/tutorial/dijkstra-algorithm-in-python)
+* [Dijksta's using Matrix](https://www.w3schools.com/dsa/dsa_algo_graphs_dijkstra.php)
+* [A* Algorithm](https://www.datacamp.com/tutorial/a-star-algorithm)
+
